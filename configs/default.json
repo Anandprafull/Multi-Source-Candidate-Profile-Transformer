@@ -1,0 +1,25 @@
+{
+  "name": "default",
+  "description": "Default projection: the full canonical profile with confidence shown.",
+  "include_confidence": true,
+  "on_missing": "null",
+  "fields": [
+    { "path": "candidate_id",       "from": "candidate_id",        "type": "string" },
+    { "path": "full_name",          "from": "full_name",           "type": "string",  "required": true },
+    { "path": "headline",           "from": "headline",            "type": "string" },
+    { "path": "email",              "from": "emails[0]",           "type": "string" },
+    { "path": "all_emails",         "from": "emails",              "type": "array" },
+    { "path": "phone",              "from": "phones[0]",           "type": "string",  "normalize": "phone" },
+    { "path": "location.city",      "from": "location.city",       "type": "string" },
+    { "path": "location.region",    "from": "location.region",     "type": "string" },
+    { "path": "location.country",   "from": "location.country",    "type": "string",  "normalize": "country" },
+    { "path": "links.linkedin",     "from": "links.linkedin",      "type": "string" },
+    { "path": "links.github",       "from": "links.github",        "type": "string" },
+    { "path": "links.portfolio",    "from": "links.portfolio",     "type": "string" },
+    { "path": "years_experience",   "from": "years_experience",    "type": "number" },
+    { "path": "skills",             "from": "skills[].name",       "type": "array" },
+    { "path": "experience",         "from": "experience",          "type": "array" },
+    { "path": "education",          "from": "education",           "type": "array" },
+    { "path": "overall_confidence", "from": "overall_confidence",  "type": "number" }
+  ]
+}

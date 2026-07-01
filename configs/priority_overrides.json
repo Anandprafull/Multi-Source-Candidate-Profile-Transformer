@@ -1,0 +1,13 @@
+{
+  "_comment": "Per-field source priority overrides. Lists are ordered highest-priority first. Remove or add entries as needed.",
+  "full_name":        ["resume", "ats_json", "linkedin_export", "linkedin_pdf", "csv", "notes"],
+  "emails":           ["ats_json", "resume", "linkedin_export", "linkedin_pdf", "csv", "notes"],
+  "phones":           ["ats_json", "resume", "linkedin_export", "linkedin_pdf", "csv", "notes"],
+  "location":         ["ats_json", "linkedin_export", "linkedin_pdf", "resume", "csv", "notes"],
+  "links":            ["github", "linkedin_export", "linkedin_pdf", "resume", "csv", "notes"],
+  "headline":         ["linkedin_export", "linkedin_pdf", "resume", "ats_json", "csv", "notes"],
+  "skills":           ["resume", "github", "linkedin_export", "linkedin_pdf", "ats_json", "csv", "notes"],
+  "experience":       ["linkedin_export", "linkedin_pdf", "resume", "ats_json", "csv", "notes"],
+  "education":        ["resume", "linkedin_export", "linkedin_pdf", "ats_json", "csv", "notes"],
+  "years_experience": ["ats_json", "resume", "linkedin_export", "linkedin_pdf", "csv", "notes"]
+}

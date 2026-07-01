@@ -1,0 +1,33 @@
+{
+  "firstName": "Prafull",
+  "lastName": "Anand",
+  "headline": "Computer Science Engineer | ML & Deep Learning",
+  "vanityName": "prafull-anand",
+  "location": { "city": "Bengaluru", "country": "India" },
+  "emails": ["prafull.anand@example.com"],
+  "experiences": [
+    {
+      "company": "HPE",
+      "title": "Research Intern",
+      "start": "2024-07",
+      "end": "present",
+      "summary": "Working on AI and machine learning research."
+    },
+    {
+      "company": "Unisys",
+      "title": "Research Intern",
+      "start": "2023-01",
+      "end": "2024-06",
+      "summary": "Developed NLP and ML pipelines."
+    }
+  ],
+  "educations": [
+    {
+      "school": "RV College of Engineering",
+      "degree": "B.E.",
+      "field": "Computer Science and Engineering",
+      "end_year": 2024
+    }
+  ],
+  "skills": ["Python", "Machine Learning", "Deep Learning", "NLP", "PyTorch", "TensorFlow", "LLM"]
+}

@@ -1,0 +1,19 @@
+{
+  "_comment": "Minimal projection for recruiter shortlisting — only identity + contact + headline.",
+  "on_missing": "null",
+  "include_confidence": true,
+  "include_provenance": false,
+  "fields": [
+    { "path": "candidate_id",    "from": "candidate_id",      "type": "string", "required": true  },
+    { "path": "full_name",       "from": "full_name",         "type": "string", "required": true  },
+    { "path": "primary_email",   "from": "emails[0]",         "type": "string", "required": false },
+    { "path": "primary_phone",   "from": "phones[0]",         "type": "string", "required": false },
+    { "path": "headline",        "from": "headline",          "type": "string", "required": false },
+    { "path": "location_city",   "from": "location.city",     "type": "string", "required": false },
+    { "path": "location_country","from": "location.country",  "type": "string", "required": false },
+    { "path": "github",          "from": "links.github",      "type": "string", "required": false },
+    { "path": "linkedin",        "from": "links.linkedin",    "type": "string", "required": false },
+    { "path": "top_skill",       "from": "skills[0].name",   "type": "string", "required": false },
+    { "path": "overall_confidence", "from": "overall_confidence", "type": "number", "required": false }
+  ]
+}
